@@ -47,7 +47,7 @@ To every member of Ferrata Together: thank you.
 
 Thank you for the encouragement on steep overhangs, the shared snacks on windy ridges, the safety checks, and the endless laughter along the way. 
 
-Above all, I’m proud that we finished all 22 summits with zero incidents—proof that looking out for each other, doing those buddy checks, and taking safety seriously lets us push our limits while keeping everyone safe.
+Above all, I’m proud that we finished all 24 summits with zero incidents—proof that looking out for each other, doing those buddy checks, and taking safety seriously lets us push our limits while keeping everyone safe.
 
 ---
 
