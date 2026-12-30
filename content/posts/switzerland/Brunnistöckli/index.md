@@ -134,6 +134,8 @@ Please send an email now or call and reserve a via ferrata set with helmet
 
 ## Topography 🗺️ 
 
+![alt text](images/topo.jpg)
+
 ## Gallery 🌄 
 
 {{< gallery match="images/*" sortOrder="desc" rowHeight="150" margins="5" thumbnailResizeOptions="600x600 q90 Lanczos" showExif=true previewType="blur" embedPreview=true loadJQuery=true >}}
